@@ -6,7 +6,7 @@
     --card-bg: #ffffff;
     --hover-color: #f5f5f5;
     --border-color: #eee;
-    --accent-color: #0066ff;
+    --accent-color: #f69c00;
     --alt-section-bg: #f9f9f9;
 }
 
@@ -17,7 +17,7 @@
     --card-bg: #2d2d2d;
     --hover-color: #333333;
     --border-color: #404040;
-    --accent-color: #3399ff;
+    --accent-color: #f69c00;
     --alt-section-bg: #252525;
 }
 
@@ -37,16 +37,16 @@ body{
     border: none;
     height: 36px;
     width: 78px;
-    background-color: #d1d1d1;
+    background-color: #d1d1d100;
     font-weight: 700;
     font-size: 12px;
     color: #494949;
     cursor: pointer;
-    transition: background-color 0.3s ease;
+    transition: color 0.3s ease;
 }
 
 .nav-button:hover{
-    background-color: #fff;
+    color: #ffffff93;
 }
 
 .nav-button-container{
